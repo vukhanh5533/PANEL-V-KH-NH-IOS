@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>HOẠT ĐỘNG ĐẦY ĐỦ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    body {
+      background: #FF69B4;
+      color: #98FF98;
+      padding: 20px;
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    .section {
+      margin-top: 25px;
+    }
+    .section h2 {
+      font-size: 16px;
+      color: red;
+      margin-bottom: 10px;
+    }
+    .option {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0A0A0A;
+      padding: 10px 15px;
+      margin-bottom: 8px;
+      border-radius: 10px;
+    }
+    .option .info {
+      display: flex;
+      flex-direction: column;
+    }
+    .option .info span:first-child {
+      font-size: 15px;
+    }
+    .option .info span:last-child {
+      font-size: 12px;
+      color: #FF69B4;
+    }
+    .toggle {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .toggle.active {
+      background: red;
+      border-color: red;
+    }
+  </style>
+</head>
+<body>
+  <h1> PANEL OB53 VŨ KHÁNH </h1>
+  <h1> ZALO 0867632725
+  <h1> FACEBOOK VŨ KHÁNH
+  <div class="section">
+    <div class="option">
+      <div class="info">
+        <span>TRICKHEADLOCK</span>
+      </div>
+      <div class="toggle" onclick="toggle(this)"></div>
+    </div>
+
+    <div class="option">
+      <div class="info">
+        <span>TRICKFOV</span>
+      </div>
+      <div class="toggle" onclick="toggle(this)"></div>
+    </div>
+
+
+  <div class="section">
+    <h2>TOUCH SENSIVITY</h2>
+
+    <div class="option">
+      <div class="info">
+        <span>TOUCH AIMLOCK</span>
+      </div>
+      <div class="toggle" onclick="toggle(this)"></div>
+    </div>
+
+    <div class="option">
+      <div class="info">
+        <span>TOUCH XIT</span>
+      </div>
+      <div class="toggle" onclick="toggle(this)"></div>
+    </div>
+
+    <div class="option">
+      <div class="info">
+        <span>TOUCH AIM</span>
+      </div>
+      <div class="toggle" onclick="toggle(this)"></div>
+    </div>
+
+    <div class="option">
+      <div class="info">
+        <span>TOUCH META</span>
+      </div>
+      <div class="toggle" onclick="toggle(this)"></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2> BOOST PFS </h2>
+
+    <div class="option">
+      <div class="info">
+        <span>PFS120</span>
+      </div>
+      <div class="toggle" onclick="toggle(this)"></div>
+    </div>
+
+     <div class="option">
+      <div class="info">
+        <span>ACTIVE</span>
+      </div>
+      <div class="toggle" onclick="toggle(this)"></div>
+    </div>
+  </div>
+
+   
+
+    <div class="option">
+      <div class="info">
+        <span>BOOST XIT </span>
+      </div>
+      <div class="toggle" onclick="toggle(this)"></div>
+    </div>
+  </div>
+
+    <div class="option">
+      <div class="info">
+        <span>TỐC ĐỘ AN TOÀN NHẤT ĐỊNH</span>
+      </div>
+      <div class="" onclick="toggle(this)"></div>
+    </div>
+  </div>
+
+  <div class="option">
+      <div class="info">
+        <span>BẢN QUYỀN VŨ KHÁNH🦦</span>
+      </div>
+      <div class="" onclick="toggle(this)"></div>
+    </div>
+  </div>
+  <script>
+    function toggle(el) {
+      el.classList.toggle("active");
+      const title = el.parentNode.querySelector(".info span").textContent;
+     alert(`ONPEN ${title} CHỨC ĐÃ KÍCH HOẠT✅`);
+    } 
+</script>
+</body>
+</html>
